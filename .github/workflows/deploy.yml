@@ -1,0 +1,62 @@
+name: Deploy CHRONOGLASS to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate ES module syntax & required web assets
+        run: |
+          set -euo pipefail
+          for required in index.html style.css src/main.js vendor/three/three.module.js docs/media/social-preview.png; do
+            if [ ! -f "$required" ]; then
+              echo "::error::Missing required asset: $required"
+              exit 1
+            fi
+          done
+          while IFS= read -r -d '' jsfile; do
+            node --check "$jsfile"
+          done < <(find src -type f -name '*.js' -print0)
+          echo "All ES modules and static assets verified."
+
+      - name: Stage clean static web bundle
+        run: |
+          mkdir -p _site/docs/media
+          cp index.html style.css .nojekyll _site/
+          cp -r src vendor _site/
+          cp docs/media/social-preview.png _site/docs/media/social-preview.png
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build-and-validate
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
