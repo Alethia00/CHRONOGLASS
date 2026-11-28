@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>CHRONOGLASS — Time-Bending 3D Action FPS</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111216'/%3E%3Cpolygon points='32,6 54,28 32,58 10,28' fill='%23ff1438'/%3E%3Cpolygon points='32,6 54,28 32,34' fill='%23ff5570'/%3E%3Cpolygon points='32,34 54,28 32,58' fill='%239b001d'/%3E%3Cpolygon points='32,6 32,34 10,28' fill='%23ff7a8f' opacity='0.85'/%3E%3C/svg%3E">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/three.module.js",
+      "three/addons/": "./vendor/three/addons/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+  <div id="hud-root"></div>
+  <div id="flash-banner" class="hidden"></div>
+  <div id="replay-banner" class="replay-cinema" aria-hidden="true">
+    <div class="replay-bar replay-bar-top">
+      <div class="replay-badge"><span class="replay-dot">●</span> REAL-TIME REPLAY</div>
+    </div>
+    <div class="replay-bar replay-bar-bottom">
+      <div class="replay-prompt" id="replay-prompt-text">[SPACE] NEXT LEVEL · [R] RESTART</div>
+    </div>
+  </div>
+  <div id="death-banner" class="hidden"></div>
+  <div id="menu-root"></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

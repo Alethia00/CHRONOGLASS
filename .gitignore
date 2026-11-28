@@ -1,0 +1,26 @@
+# Yerel çalıştırma / paketleme scriptleri ve arşivler
+*.bat
+*.ps1
+*.zip
+*.md
+
+# Yedek klasörleri ve geçici dosyalar
+backup/
+backups/
+yedek/
+yedekler/
+*_backup/
+*_yedek/
+*.bak
+*.orig
+*.tmp
+tmp/
+temp/
+
+# Sistem ve editör dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
