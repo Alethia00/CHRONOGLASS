@@ -1,11 +1,16 @@
-# Yerel çalıştırma / paketleme scriptleri ve arşivler
+# Local launcher / packaging scripts & archives
 *.bat
 *.ps1
 *.zip
-*.md
-!README.md
 
-# Yedek klasörleri ve geçici dosyalar
+# Internal workspace & release notes
+GEMINI.md
+ITCH_RELEASE_GUIDE.md
+CLAUDE.md
+AGENTS.md
+
+# Backup directories, build staging & temporary files
+_site/
 backup/
 backups/
 yedek/
@@ -18,7 +23,7 @@ yedekler/
 tmp/
 temp/
 
-# Sistem ve editör dosyaları
+# OS & editor artifacts
 .DS_Store
 Thumbs.db
 desktop.ini

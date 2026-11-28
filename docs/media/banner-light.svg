@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%" role="img" aria-label="CHRONOGLASS — Time Moves When You Move">
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f6f2"/>
+      <stop offset="60%" stop-color="#efede6"/>
+      <stop offset="100%" stop-color="#f5ecee"/>
+    </linearGradient>
+    <linearGradient id="crimsonGlowLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e00d2f"/>
+      <stop offset="65%" stop-color="#ff1438"/>
+      <stop offset="100%" stop-color="#008fa3"/>
+    </linearGradient>
+    <radialGradient id="prismAuraLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff1438" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#ff1438" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ff1438" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridLight" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#111216" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Alabaster Gallery Frame -->
+  <rect width="1200" height="300" rx="6" fill="url(#bgLight)"/>
+  <rect width="1200" height="300" rx="6" fill="url(#gridLight)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="5" fill="none" stroke="#d5d2c8" stroke-width="2"/>
+
+  <!-- Architectural Crop Marks -->
+  <path d="M24 44 V24 H44 M1156 24 H1176 V44 M24 256 V276 H44 M1156 276 H1176 V256" fill="none" stroke="#e00d2f" stroke-width="2"/>
+  <line x1="68" y1="24" x2="1132" y2="24" stroke="#111216" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="68" y1="276" x2="1132" y2="276" stroke="#111216" stroke-opacity="0.09" stroke-width="1"/>
+
+  <!-- Left Crimson Monolith Bar -->
+  <rect x="64" y="66" width="5" height="168" fill="#e00d2f"/>
+
+  <!-- Top Telemetry Tag -->
+  <text x="88" y="84" fill="#007b8c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="3.5">SWISS BRUTALIST 3D ACTION FPS // PROCEDURAL THREE.JS ENGINE</text>
+
+  <!-- Main Title -->
+  <text x="86" y="162" fill="#0c0e14" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="900" letter-spacing="6">CHRONOGLASS</text>
+
+  <!-- Accent Rule -->
+  <rect x="88" y="182" width="490" height="2" fill="url(#crimsonGlowLight)"/>
+
+  <!-- Subtitle -->
+  <text x="88" y="214" fill="#d10a2a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="4.5">TIME MOVES ONLY WHEN YOU MOVE</text>
+
+  <!-- Spec Readout -->
+  <text x="88" y="242" fill="#4b5362" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2">0.04x — 1.00x DILATION   ·   20 CHAMBERS   ·   3 BOSSES   ·   ZERO-INSTALL WEBGL</text>
+
+  <!-- Right Crystalline Prism & Grapple Ring -->
+  <g transform="translate(1015, 150)">
+    <circle cx="0" cy="0" r="118" fill="url(#prismAuraLight)"/>
+    <circle cx="0" cy="0" r="92" fill="none" stroke="#008fa3" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="8 6"/>
+    <circle cx="0" cy="0" r="72" fill="none" stroke="#111216" stroke-opacity="0.12" stroke-width="1"/>
+
+    <!-- Floating Crystal Shards -->
+    <polygon points="-98,-44 -78,-56 -84,-34" fill="#e00d2f" opacity="0.88"/>
+    <polygon points="88,-52 108,-40 92,-30" fill="#ff3b5c" opacity="0.82"/>
+    <polygon points="82,54 102,44 94,68" fill="#008fa3" opacity="0.82"/>
+    <polygon points="-86,58 -68,48 -74,70" fill="#e00d2f" opacity="0.72"/>
+
+    <!-- Central Faceted Chrono-Crystal -->
+    <polygon points="0,-78 58,-12 0,82 -58,-12" fill="#e00d2f"/>
+    <polygon points="0,-78 58,-12 0,8" fill="#ff4766"/>
+    <polygon points="0,8 58,-12 0,82" fill="#8a0019"/>
+    <polygon points="0,-78 0,8 -58,-12" fill="#ff758c" opacity="0.92"/>
+    <polygon points="0,8 -58,-12 0,82" fill="#b30022"/>
+    <polygon points="0,-78 58,-12 0,82 -58,-12" fill="none" stroke="#111216" stroke-opacity="0.18" stroke-width="1.2"/>
+  </g>
+</svg>
