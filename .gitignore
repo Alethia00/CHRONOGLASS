@@ -3,6 +3,7 @@
 *.ps1
 *.zip
 *.md
+!README.md
 
 # Yedek klasörleri ve geçici dosyalar
 backup/
